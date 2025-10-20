@@ -110,7 +110,7 @@ Upload `ota-update-bundle.zip` somewhere public and put the direct-download URL 
 
 ```json
 {
-  "version": "0.0.2",
+  "version": "2", // 2, 3, 4, ..., x
   "versionName": "1",
   "downloadIosUrl": "https://drive.google.com/uc?export=download&id=YOUR_FILE_ID"
 }
